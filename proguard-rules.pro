@@ -1,0 +1,1 @@
+-keep class com.chipwork.helper.model.** { *; }
